@@ -1,6 +1,12 @@
 # VINYL FIND Demo
 
+VINYL FIND is a mobile-first capstone demo for discovering, comparing, and trading vinyl records. It uses React, TypeScript, and Vite. The demo combines a record catalog with simulated resale, group-buying, and seller inspection flows.
+
+[Open the demo](https://0x51018.github.io/Tegyeong-Demo/)
+
 창업 캡스톤 디자인 수업에서 사용할 모바일 퍼스트 바이닐 탐색·거래 서비스 데모입니다.
+
+<img src="docs/images/vinyl-find.png" alt="VINYL FIND demo home screen with vinyl search and record listings" width="360">
 
 ## Stack
 
